@@ -1,6 +1,6 @@
 # Farmers Database 2.0
 
-Farmer registration and visitor entry system for **KVK Krishnagiri** (Krishi Vigyan Kendra), Tamil Nadu.
+Farmer registration and visitor entry system for **KVK Krishnagiri**, Tamil Nadu.
 
 ## Live pages
 
