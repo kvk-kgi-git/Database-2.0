@@ -989,6 +989,48 @@
                 font-size: 11px
             }
         }
+      /* ===== SHRINK LANDING (desktop) + REMOVE EXTRA SCROLL ===== */
+      
+      /* the 70px body padding was pushing the page past 100vh */
+      body { padding-bottom: 0 }
+      .landing { padding-bottom: 85px }      /* room for the language button */
+      .form-page { padding-bottom: 90px }
+      .success-page { padding-bottom: 90px }
+      
+      @media screen and (min-width: 701px) {
+          .landing-card {
+              max-width: 700px;
+              padding: 32px 28px;
+              border-radius: 24px
+          }
+      
+          .logos { gap: 22px; margin-bottom: 16px }
+      
+          .logo-wrap, .logo { width: 74px; height: 74px }
+          .logo { padding: 8px }
+      
+          .landing-title { font-size: clamp(26px, 3.6vw, 36px) }
+          .landing-title::after { width: 52px; margin-top: 10px }
+      
+          .landing-subtitle {
+              font-size: 14px;
+              line-height: 1.6;
+              margin: 12px auto 18px;
+              max-width: 560px
+          }
+      
+          .phone-box { max-width: 400px }
+          .phone-input { height: 46px; font-size: 16px }
+      
+          .primary-button {
+              padding: 12px 28px;
+              font-size: 15px;
+              margin-top: 12px
+          }
+      
+          .status-message { margin-top: 10px }
+          .landing .footer { margin-top: 14px }
+      }
     </style>
 </head>
 
